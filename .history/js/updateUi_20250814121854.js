@@ -1,0 +1,19 @@
+
+const listel = document.querySelector(".list")
+
+
+const updateUi = function(data) {
+    listel.innerHTML = ""
+    data.forEach(tour => {
+        let li = document.createElement("li")
+        let link = document.createElement("a")
+        link
+        li.append(link)
+        let title = document.createElement("h2")
+        let desc = document.createElement("p")
+        
+    });
+}
+
+
+

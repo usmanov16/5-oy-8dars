@@ -1,0 +1,6 @@
+
+const getData = async ()=> {
+    try {
+        
+    }
+}

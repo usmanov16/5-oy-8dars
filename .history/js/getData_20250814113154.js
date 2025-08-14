@@ -1,0 +1,17 @@
+
+
+const Url = "https:json-api.uz/api/project/tours/tours" 
+
+const getData = async ()=> {
+    let data = null
+    let error = null
+    
+    try {
+        let response = await fetch(Url)
+        if(response.ok)
+
+    } catch (err) {
+        error = err.message 
+
+    }
+}
